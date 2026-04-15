@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Care Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Hair Care Hub</h1>
+        <input type="text" id="searchBar" placeholder="Search for growth tips...">
+    </header>
+    <main>
+        <section id="growthTips">
+            <h2>Growth Tips</h2>
+            <ul id="tipsList">
+                <li>Drink plenty of water for healthy hair.</li>
+                <li>Regular trimming helps to prevent split ends.</li>
+                <li>Use a silk pillowcase to reduce hair breakage.</li>
+                <li>Incorporate omega-3 fatty acids into your diet.</li>
+            </ul>
+        </section>
+        <section id="faq">
+            <h2>FAQs</h2>
+            <div class="faq-item">
+                <h3>How often should I wash my hair?</h3>
+                <p>It depends on your hair type; usually 1-2 times a week is recommended.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can I speed up hair growth?</h3>
+                <p>While genetics play a critical role, maintaining a healthy lifestyle can help.</p>
+            </div>
+        </section>
+        <section id="lengthTracker">
+            <h2>Length Tracker</h2>
+            <input type="number" id="lengthInput" placeholder="Enter Length (cm)">
+            <button id="addLength">Add Length</button>
+            <div id="lengthMeasurements">
+                <h3>Your Length Measurements:</h3>
+                <ul id="lengthList"></ul>
+            </div>
+            <h4 id="growthRate"></h4>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Hair Care Hub. All rights reserved.</p>
+    </footer>
+</body>
+</html>
