@@ -3,49 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hair Care Hub</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <title>Luxury Hair Care Hub</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f8f5e1; color: #400e7a; }
+        nav { background-color: #c39b57; padding: 10px; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; }
+        .hero { background: linear-gradient(to right, #c39b57, #f8f5e1); padding: 50px; text-align: center; }
+        .hero h1 { color: #400e7a; font-size: 3em; animation: fadeIn 2s; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Hair Care Hub</h1>
-        <input type="text" id="searchBar" placeholder="Search for growth tips...">
-    </header>
-    <main>
-        <section id="growthTips">
-            <h2>Growth Tips</h2>
-            <ul id="tipsList">
-                <li>Drink plenty of water for healthy hair.</li>
-                <li>Regular trimming helps to prevent split ends.</li>
-                <li>Use a silk pillowcase to reduce hair breakage.</li>
-                <li>Incorporate omega-3 fatty acids into your diet.</li>
-            </ul>
-        </section>
-        <section id="faq">
-            <h2>FAQs</h2>
-            <div class="faq-item">
-                <h3>How often should I wash my hair?</h3>
-                <p>It depends on your hair type; usually 1-2 times a week is recommended.</p>
-            </div>
-            <div class="faq-item">
-                <h3>Can I speed up hair growth?</h3>
-                <p>While genetics play a critical role, maintaining a healthy lifestyle can help.</p>
-            </div>
-        </section>
-        <section id="lengthTracker">
-            <h2>Length Tracker</h2>
-            <input type="number" id="lengthInput" placeholder="Enter Length (cm)">
-            <button id="addLength">Add Length</button>
-            <div id="lengthMeasurements">
-                <h3>Your Length Measurements:</h3>
-                <ul id="lengthList"></ul>
-            </div>
-            <h4 id="growthRate"></h4>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 Hair Care Hub. All rights reserved.</p>
-    </footer>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="hero">
+        <h1>Welcome to Luxury Hair Care Hub</h1>
+        <p>Your gateway to elegance and beauty.</p>
+    </div>
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Discover the finest hair care products and services.</p>
+    </section>
+    <section id="services">
+        <h2>Our Services</h2>
+        <p>From professional styling to essential hair treatments.</p>
+    </section>
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Get in touch for inquiries and appointments.</p>
+    </section>
 </body>
 </html>
